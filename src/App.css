@@ -217,3 +217,28 @@ footer {
   padding-bottom: 1rem;
   text-align: center;
 }
+#faq .chakra-accordion__button {
+  background-color: transparent;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#faq .chakra-accordion__item {
+  border-top: 1px solid lightgrey;
+  border-bottom: none;
+}
+
+#faq .chakra-accordion__item:last-child {
+  border-bottom: 1px solid lightgrey;
+}
+
+#faq .chakra-accordion__panel {
+  color: white;
+  text-align: center;
+}
+
+#faq h1 {
+  font-weight: normal;
+}
